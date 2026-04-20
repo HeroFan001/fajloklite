@@ -1,0 +1,10 @@
+
+ 0. magyar, utf-8, Fájlok, mappa.png
+ 1. linear fehér-kék
+ 2. nincs strict mode
+ 3. 90%, középen
+    űrlap és lista: rgba(255, 255, 255, 0.50) háttér
+    lista egy sora fölött: lightgreen háttér
+    + és CSAK ilyenkor jelenjen meg a törlés!
+ 4. Fájltípus: *.docx, *.html, *.jpeg (alap!), *.txt
+    Hozzáad: annyi képet, ahány darab + mappa, ha
